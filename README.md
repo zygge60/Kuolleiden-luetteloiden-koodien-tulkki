@@ -8,7 +8,7 @@ Digitoidut luettelot ovat selattavissa Digihakemistossa: <https://digihakemisto.
 
 Ohjelma on yksi HTML-tiedosto eikä vaadi asennusta, palvelinta tai verkkoyhteyttä – kaikki koodistot on upotettu tiedostoon.
 
-1. Avaa `index.html` selaimessa (tai käytä [GitHub Pages -sivua](https://zygge60.github.io/Suomalaisten-kuolinsyytilastojen-koodien-tulkki/)).
+1. Avaa `index.html` selaimessa (tai käytä [GitHub Pages -sivua](https://zygge60.github.io/Kuolleiden-luetteloiden-koodien-tulkki).
 2. Valitse tilaston vuosi. Koodien merkitys ja rivin rakenne vaihtelevat vuosittain, joten vuosi on valittava ensin.
 3. Syötä koodit joko **koko rivin tulkintaan** tai yksittäisiin hakukenttiin.
 
