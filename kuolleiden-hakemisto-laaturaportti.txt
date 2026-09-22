@@ -1,0 +1,67 @@
+Rivejä yhteensä: 8728
+Tyypit: {'etusivu': 70, 'nimi': 8302, 'tyhja': 356}
+
+Vuosittain (kuvia / nimirivejä / tyhjiä / etusivuja / epäjärjestys):
+  1955: 768 / 756 / 0 / 12 / 4
+  1956: 692 / 679 / 2 / 11 / 3
+  1957: 789 / 777 / 0 / 12 / 2
+  1958: 760 / 689 / 58 / 13 / 1
+  1959: 754 / 712 / 33 / 9 / 3
+  1960: 896 / 826 / 62 / 8 / 4
+  1961: 775 / 745 / 27 / 3 / 6
+  1962: 821 / 756 / 64 / 1 / 3
+  1963: 804 / 749 / 54 / 1 / 1
+  1964: 811 / 770 / 41 / 0 / 1
+  1965: 858 / 843 / 15 / 0 / 2
+
+Esimerkkejä huomautuksellisista riveistä:
+  1955 kuva 11: 'Väkivaltainen kuolema / Siviilisääty ja syntyperä / Kuolintodistuksen antoperusteet «ks. kansainvälinen tautiluokitus http://www.wolfbane.com/icd/index.html»' -> None … None [ks. kansainvälinen tautiluokitus http://www.wolfbane.com/icd/index.html]
+  1955 kuva 12: 'Aakko - Aalto «Sarakeotsikot/Kolumnrubriker»' -> Aakko … Aalto [Sarakeotsikot/Kolumnrubriker]
+  1955 kuva 84: 'Haapaniemi - Haatainen «myös Haapanen …»' -> Haapaniemi … Haatainen [myös Haapanen …]
+  1955 kuva 105: 'Heikkinen ja Heikkilä «sekaisin»' -> Heikkinen … Heikkinen [sekaisin]
+  1955 kuva 106: 'Heikkilä, Heikkinen «sekaisin»' -> Heikkilä … Heikkinen [sekaisin]
+  1955 kuva 107: 'Heikkilä, Heikkinen «sekaisin»' -> Heikkilä … Heikkinen [sekaisin]
+  1955 kuva 204: 'Kallelainen - Kallio «aakkosjärjestyksessä sotkuja»' -> Kallelainen … Kallio [aakkosjärjestyksessä sotkuja]
+  1955 kuva 270: 'Koskela - Koskenranta «aakkoset sekaisin»' -> Koskela … Koskenranta [aakkoset sekaisin]
+  1955 kuva 306: 'Laakso - Laaksonen «aakkoset sekaisin»' -> Laakso … Laaksonen [aakkoset sekaisin]
+  1955 kuva 307: 'Laaksonen - Laakso' -> Laakso … Laaksonen [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+  1955 kuva 308: 'Laaksonen - Laakso' -> Laakso … Laaksonen [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+  1955 kuva 316: 'Laine - Lain' -> Lain … Laine [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+  1955 kuva 394: 'Marttinen - Marttila' -> Marttila … Marttinen [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+  1955 kuva 474: 'TimonenOksanen - Olander' -> Olander … TimonenOksanen [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+  1955 kuva 607: 'Saransalmi - Salolahti' -> Salolahti … Saransalmi [alku ja loppu vaihdettu (indeksissä väärinpäin)]
+
+Yhdysnimien aakkostus (Ylä-Outinen jne.): 1955–1962 erotin ennen kirjaimia ('Ylä Outinen' < 'Yläinen'; 1962 viiva lisätty käsin), 1963–1965 yhteen kirjoitettuna ja koko sanan mukaan ('Yläinen' < 'Yläoutinen'). Indeksin todisteet: 1955 k.747 'Vähä-Rantala - Vähäkungas' ennen 'Vähälahti'; 1956 k.687 'Ylä Pöntinen' ennen 'Yläjääski'; 1962 k.812–814 'Yli-Kuha', 'Yli-Kulju' ennen 'Ylikoski'; 1965 k.15 lista 'Ala Jakku, Alajoki, Ala Juuma, Alajärvi' (erotin ohitettu).
+Yhdysnimiesiintymät indeksissä (välilyönnillä / viivalla): 1955: 0/11, 1956: 0/4, 1957: 0/3, 1958: 0/4, 1959: 0/4, 1960: 0/4, 1961: 0/2, 1962: 0/9, 1963: 0/0, 1964: 0/1, 1965: 0/1
+Kuvista tarkistettu (22.9.2026): 1955 k.754 V…Vö-nimet, sitten Waarala, Wacklin, Wahlberg (W oma kirjain V:n jälkeen); 1956 k.650 Veilanti, Weinstein, Weissenberg, Veivo (W = V); 1965 k.812 Vest/West vuorottelevat (W = V); 1957 k.783 s.771: Ylivieto, Ylä Ajos, Ylä Herttuala, …, Ylä Outinen, Ylä Peltomaa (erotin ennen kirjaimia); 1964 k.806: Ylänne, Ylänousiala, Yläoutinen (3 riviä), Yläperäinen (yhteen kirjoitettuna, koko sanan mukaan).
+Loppuaakkoset: normaalisti V W Y Z Å Ä Ö; 1956 Z ennen Y:tä (k.684); 1959 Z ja Å ennen Y:tä (k.746–747, indeksoijan huomautus). Ä ja Ö ovat kaikkina vuosina omia kirjaimia Y:n/Å:n jälkeen (Hyvönen … Häkkinen joka vuosi).
+
+Kollaatiot: Counter({'v=w': 7530, 'w erillinen': 748, 'v=w, käännetty': 16, 'w erillinen, käännetty': 8})
+
+Rivit, joissa alku ja loppu oli väärinpäin (vaihdettu):
+  1955 kuva 307: 'Laaksonen - Laakso' -> Laakso … Laaksonen
+  1955 kuva 308: 'Laaksonen - Laakso' -> Laakso … Laaksonen
+  1955 kuva 316: 'Laine - Lain' -> Lain … Laine
+  1955 kuva 394: 'Marttinen - Marttila' -> Marttila … Marttinen
+  1955 kuva 474: 'TimonenOksanen - Olander' -> Olander … TimonenOksanen
+  1955 kuva 607: 'Saransalmi - Salolahti' -> Salolahti … Saransalmi
+  1955 kuva 611: 'Savolainen - Savola' -> Savola … Savolainen
+  1955 kuva 671: 'Teräs - Tervonen' -> Tervonen … Teräs
+  1956 kuva 574: 'Strandberg - Stenius' -> Stenius … Strandberg
+  1956 kuva 640: 'Valkeinen, -, Valkama' -> Valkama … Valkeinen
+  1958 kuva 243: 'Kiviranta - Kivimäki' -> Kivimäki … Kiviranta
+  1958 kuva 287: 'Tuosmanen - Kurala' -> Kurala … Tuosmanen
+  1959 kuva 370: 'Lydman - Långström' -> Långström … Lydman
+  1960 kuva 175: 'Hyvärinen - Hytönen' -> Hytönen … Hyvärinen
+  1960 kuva 306: 'Konttinen - Kontio' -> Kontio … Konttinen
+  1960 kuva 427: 'Linna - Hynnilä' -> Hynnilä … Linna
+  1960 kuva 584: 'Penttinen - Pentti' -> Pentti … Penttinen
+  1961 kuva 267: 'Kortelainen - Korven - Korpinen' -> Korpinen … Kortelainen
+  1961 kuva 555: 'Riestola - Reinikainen' -> Reinikainen … Riestola
+  1961 kuva 764: 'Välimäki - Voutilainen' -> Voutilainen … Välimäki
+  1961 kuva 765: 'Voutilainen - Venäläinen' -> Venäläinen … Voutilainen
+  1962 kuva 445: 'Mäkeläinen - Mäki - Mantila' -> Mantila … Mäkeläinen
+  1965 kuva 639: 'Rytkönen - Rastedt' -> Rastedt … Rytkönen
+  1965 kuva 782: 'Ubaleht - Ukkonen, Töykkälä - Töyräs' -> Töyräs … Ubaleht
+
+W:n aakkostus: 1955 W on oma kirjain V:n jälkeen ja ennen Y:tä (kuvat 754–760: 'Väärälä - Wahlström' ... 'Winter - Yli-Kleemola'); 1956–1965 W = V (esim. 1956 'Wegelius-Weide', 'Weidenbach- Vellonen'; 1965 'Vesalainen - Wessman', 'Wessman - Vesterinen').
